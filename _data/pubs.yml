@@ -1,6 +1,7 @@
 # Publications shown on /publications/.
 # year: the section the entry is listed under.  topic: inverse | generative | reasoning | vision | writing.
 # venues: kind is "solid" (published at a main venue), "review" (under review) or "line" (workshop, blog, preprint).
+#   The list shows the first venue only, as "short" when given; full workshop names belong on the project page.
 # links: the first one is where the title leads.  The row's figure is assets/img/pubs/<key>.jpg.
 # featured: optional; puts the entry in the large panels at the top (before / after pictures with a divider).
 - key: paseo
@@ -47,7 +48,7 @@
   title: "Sparse Scheduled Diffusion Guidance for Inverse Problems"
   authors: "Abduragim Shtanchaev, Albina Ilina, Yazid Janati, Arip Asadulaev, Martin Takac, Eric Moulines"
   venues:
-    - { name: "ICLR 2026 ReALM-GEN Workshop", kind: line }
+    - { name: "ICLR 2026 ReALM-GEN Workshop", short: "ICLR 2026 Workshop", kind: line }
   links:
     - { label: Project, url: /projects/spin/ }
     - { label: Paper, url: "https://arxiv.org/pdf/2603.07860" }

@@ -24,6 +24,8 @@ layout: default
     --sp-rule: #2B2D34; --sp-blue: #D7FF3E; --sp-red: #FF6B5E;
   }
   .toggle-container { display: none; }
+  footer.sticky-bottom { color: var(--global-footer-text-color); font-size: .8rem; }
+  footer.sticky-bottom a { color: var(--global-footer-link-color); }
   body { overflow-x: clip; }
 
   .sp { font-family: "Barlow", "Avenir Next", "Helvetica Neue", sans-serif; color: var(--sp-ink);
@@ -31,7 +33,7 @@ layout: default
   .sp *, .sp *::before, .sp *::after { box-sizing: border-box; }
   .sp a { color: var(--sp-blue); }
   .sp i.v { font-family: "Times New Roman", serif; font-style: italic; font-size: 1.08em; }
-  .sp-lab { font-family: "IBM Plex Mono", "SF Mono", Menlo, monospace; font-size: .72rem; font-weight: 400; letter-spacing: .12em; text-transform: uppercase; }
+  .sp-lab { font-family: "IBM Plex Mono", "SF Mono", Menlo, monospace; font-size: .75rem; font-weight: 400; letter-spacing: .09em; text-transform: uppercase; }
   .sp-bleed { width: 100vw; margin-left: calc(50% - 50vw); }
   .sp-in { width: min(1180px, calc(100vw - 2rem)); margin: 0 auto; }
   .sp-wide { width: min(1180px, calc(100vw - 2rem)); margin-left: calc(50% - min(590px, 50vw - 1rem)); }
@@ -99,12 +101,12 @@ layout: default
     touch-action: none; }
   .sp:not(.sp-js) .sp-cmp-knob { display: none; }   /* without the script the pictures stay half and half */
   .sp-cmp-knob svg { width: 1.1rem; height: 1.1rem; fill: var(--sp-blue); }
-  .sp-tag { position: absolute; top: .6rem; font-size: .58rem; padding: .28rem .5rem; border-radius: 99px; pointer-events: none;
+  .sp-tag { position: absolute; top: .6rem; font-size: .75rem; padding: .28rem .5rem; border-radius: 99px; pointer-events: none;
     background: rgba(10,11,14,.72); color: var(--sp-ink); }
   .sp-tag.l { left: .6rem; } .sp-tag.r { right: .6rem; color: var(--sp-blue); }
   .sp-plate figcaption { padding-top: .85rem; }
   .sp-plate figcaption b { font-family: "Barlow Condensed", sans-serif; font-weight: 800; text-transform: uppercase; font-size: clamp(1.1rem, 2.2vw, 1.6rem); line-height: 1.05; }
-  .sp-plate figcaption b small { font-family: "IBM Plex Mono", Menlo, monospace; font-size: .66rem; font-weight: 400; letter-spacing: .1em;
+  .sp-plate figcaption b small { font-family: "IBM Plex Mono", Menlo, monospace; font-size: .75rem; font-weight: 400; letter-spacing: .1em;
     color: var(--sp-blue); margin-right: .6em; vertical-align: .3em; }
 
   /* ---------- contributions ---------- */
@@ -130,7 +132,7 @@ layout: default
   .sp-sched.live .sp-s-run i.on { background: var(--sp-blue); }
   .sp-sched.live .sp-s-run i.end { background: var(--sp-paper); }
   .sp-sched.live .sp-s-run i.end.on { background: var(--sp-ink); }
-  .sp-s-tag { position: absolute; left: 0; bottom: .7rem; font-family: "IBM Plex Mono", Menlo, monospace; font-size: .66rem; letter-spacing: .12em; text-transform: uppercase;
+  .sp-s-tag { position: absolute; left: 0; bottom: .7rem; font-family: "IBM Plex Mono", Menlo, monospace; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase;
     line-height: 1.3; color: var(--sp-dim); }
   .sp-s-tag b { display: block; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 1.7rem;
     letter-spacing: 0; color: var(--sp-ink); line-height: 1.05; }
@@ -167,15 +169,15 @@ layout: default
   .sp-fig a { display: block; }
   /* The overview is a drawing on pale paper. Inverted (hues kept) and screened onto the page, it reads as chalk on the dark ground. */
   .sp-fig img { display: block; width: 100%; height: auto; filter: invert(1) hue-rotate(180deg) contrast(1.15); mix-blend-mode: screen; }
-  .sp-fig figcaption { font-family: "IBM Plex Mono", Menlo, monospace; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--sp-dim); text-align: center; margin-top: .6rem; }
+  .sp-fig figcaption { font-family: "IBM Plex Mono", Menlo, monospace; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--sp-dim); text-align: center; margin-top: .6rem; }
 
   /* ---------- results ---------- */
   .sp-tablewrap { margin-top: 1.6rem; }
   .sp table.sp-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin: 0; color: var(--sp-ink); }
   .sp-table caption { caption-side: top; text-align: left; padding: 0 0 .7rem; color: var(--sp-dim); font-family: "IBM Plex Mono", Menlo, monospace;
-    font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; }
+    font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; }
   .sp-table th, .sp-table td { border: 0; background: none; text-align: left; padding: .7rem .5rem; }
-  .sp-table thead th { font-family: "IBM Plex Mono", Menlo, monospace; font-size: .7rem; font-weight: 400; letter-spacing: .12em; text-transform: uppercase;
+  .sp-table thead th { font-family: "IBM Plex Mono", Menlo, monospace; font-size: .75rem; font-weight: 400; letter-spacing: .12em; text-transform: uppercase;
     color: var(--sp-dim); border-bottom: 1px solid var(--sp-dim); padding-bottom: .55rem; }
   .sp-table tbody th { font-weight: 500; color: var(--sp-soft); }
   .sp-table tbody tr > * { border-bottom: 1px solid var(--sp-rule); }
@@ -203,7 +205,7 @@ layout: default
   .sp-bar.us .n, .sp-bar.us .v { font-weight: 600; color: var(--sp-blue); } .sp-bar.us .b i { background: var(--sp-blue); }
   .sp-takes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 3rem; margin-top: 2.4rem; }
   .sp-takes p { margin: 0; font-weight: 500; font-size: clamp(1.1rem, 2vw, 1.3rem); line-height: 1.38; }
-  .sp-takes b { display: block; font-family: "IBM Plex Mono", Menlo, monospace; font-size: .7rem; font-weight: 400; letter-spacing: .12em;
+  .sp-takes b { display: block; font-family: "IBM Plex Mono", Menlo, monospace; font-size: .75rem; font-weight: 400; letter-spacing: .12em;
     text-transform: uppercase; margin-bottom: .5rem; color: var(--sp-blue); }
 
   /* ---------- limits, citation ---------- */
@@ -212,7 +214,7 @@ layout: default
   .sp-bib { position: relative; border: 1px solid var(--sp-rule); border-radius: .6rem; background: var(--sp-paper-2); }
   .sp-bib pre { margin: 0; padding: 1.2rem 1.3rem; overflow-x: auto; background: none; border: 0; color: var(--sp-soft);
     font-family: "IBM Plex Mono", "SF Mono", Menlo, monospace; font-size: .82rem; line-height: 1.6; }
-  .sp-bib button { position: absolute; top: .7rem; right: .7rem; font-family: "IBM Plex Mono", Menlo, monospace; font-size: .66rem; letter-spacing: .12em;
+  .sp-bib button { position: absolute; top: .7rem; right: .7rem; font-family: "IBM Plex Mono", Menlo, monospace; font-size: .75rem; letter-spacing: .12em;
     text-transform: uppercase; padding: .4rem .75rem; border-radius: 99px; cursor: pointer; border: 1px solid var(--sp-rule); background: var(--sp-paper); color: var(--sp-soft); }
   .sp-bib button:hover { border-color: var(--sp-blue); color: var(--sp-blue); }
   .sp-end { color: var(--sp-dim); margin: 3rem 0 1rem; }
@@ -226,16 +228,16 @@ layout: default
   @media (max-width: 759px) {
     .sp-plates { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.3rem; }
     .sp-three, .sp-phases, .sp-cost, .sp-takes { grid-template-columns: minmax(0, 1fr); }
-    .sp-s-tag { font-size: .6rem; letter-spacing: .08em; }
+    .sp-s-tag { font-size: .75rem; letter-spacing: .08em; }
     .sp-s-tag b { font-size: 1.35rem; }
     .sp-s-run .sp-s-tag { left: .7rem; }
-    .sp-tag { font-size: .52rem; }
+    .sp-tag { font-size: .62rem; letter-spacing: .06em; }   /* two tags share a picture half a phone wide */
     .sp-table th, .sp-table td { padding: .6rem .3rem; }
     .sp-table td { font-size: 1rem; }
     .sp-table td small { display: block; margin: 0; }
     .sp-table td:not(.best) strong, .sp-table td:not(.best) small { padding-left: 0; }
     .sp-table td.best strong::before { margin-right: .25rem; }
-    .sp-bib pre { padding-top: 3rem; font-size: .74rem; }
+    .sp-bib pre { padding-top: 3rem; font-size: .75rem; }
   }
   @media (prefers-reduced-motion: reduce) {
     .sp-links a, .sp-phase li, .sp-phase li::before { transition: none; }

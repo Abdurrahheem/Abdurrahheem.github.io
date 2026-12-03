@@ -18,7 +18,7 @@ description: "Curriculum vitae of Abduragim Shtanchaev."
   </header>
 
   {% if r.education %}
-  <div class="dr-sec word now"><h2 class="dr-num">Education</h2><span class="dr-note dr-mono">{{ r.education.size }} degrees</span></div>
+  <h2 class="dr-head">Education</h2>
   {% for x in r.education %}{% assign a = x.startDate | slice: 0, 4 %}{% assign b = x.endDate | slice: 0, 4 %}
   <article class="dr-row">
     <div class="dr-when dr-mono">{{ a }} &mdash; {{ b }}</div>
@@ -32,7 +32,7 @@ description: "Curriculum vitae of Abduragim Shtanchaev."
   {% endif %}
 
   {% if r.work %}
-  <div class="dr-sec word"><h2 class="dr-num">Experience</h2><span class="dr-note dr-mono">{{ r.work.size }} roles</span></div>
+  <h2 class="dr-head">Experience</h2>
   {% for x in r.work %}{% assign a = x.startDate | slice: 0, 4 %}{% if x.endDate == 'Present' %}{% assign b = 'now' %}{% else %}{% assign b = x.endDate | slice: 0, 4 %}{% endif %}
   <article class="dr-row">
     <div class="dr-when dr-mono">{% if a == b %}{{ a }}{% else %}{{ a }} &mdash; {{ b }}{% endif %}</div>
@@ -46,7 +46,7 @@ description: "Curriculum vitae of Abduragim Shtanchaev."
   {% endif %}
 
   {% if r.awards %}
-  <div class="dr-sec word"><h2 class="dr-num">Awards</h2><span class="dr-note dr-mono">{{ r.awards.size }}</span></div>
+  <h2 class="dr-head">Awards</h2>
   {% for x in r.awards %}
   <article class="dr-row slim">
     <div class="dr-when dr-mono">{{ x.date }}</div>
@@ -56,17 +56,17 @@ description: "Curriculum vitae of Abduragim Shtanchaev."
   {% endif %}
 
   {% if r.skills %}
-  <div class="dr-sec word"><h2 class="dr-num">Skills</h2></div>
+  <h2 class="dr-head">Skills</h2>
   {% for x in r.skills %}
   <article class="dr-row slim">
     <div class="dr-when dr-mono">{{ x.name }}</div>
-    <div class="dr-chipsline">{% for k in x.keywords %}<span>{{ k }}</span>{% endfor %}</div>
+    <p class="dr-list">{{ x.keywords | join: "&nbsp;&middot; " }}</p>
   </article>
   {% endfor %}
   {% if r.languages %}
   <article class="dr-row slim">
     <div class="dr-when dr-mono">Languages</div>
-    <div class="dr-chipsline">{% for x in r.languages %}<span>{{ x.language }} <i>{{ x.fluency }}</i></span>{% endfor %}</div>
+    <p class="dr-list">{% for x in r.languages %}{{ x.language }} <i>{{ x.fluency }}</i>{% unless forloop.last %}&nbsp;&middot; {% endunless %}{% endfor %}</p>
   </article>
   {% endif %}
   {% endif %}
